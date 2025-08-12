@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- <form action="">
+      <h1>STUDENT REGISTRATION FORM</h1>
+      <hr />
+      <label for="">Student Name</label><br />
+      <input type="text" placeholder="First name" />
+      <input type="text" placeholder="Middle name" />
+      <input type="text" placeholder="Last name" />
+    </form> -->
+ 
+    <style>
+        table {
+            width: 50%;
+            margin: auto;
+            border-collapse: collapse;
+            border: 1px solid #ccc;
+        }
+        td, th {
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        h2 {
+            text-align: center;
+        }
+        input[type="submit"], input[type="reset"] {
+            width: 100px;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form action="https://formsubmit.co/fayazkhanvu@gmail.com" method="post">
+        <table>
+            <tr>
+                <td><label for="fname">First Name:</label></td>
+                <td><input type="text" id="fname" name="first_name" required></td>
+            </tr>
+            <tr>
+                <td><label for="lname">Last Name:</label></td>
+                <td><input type="text" id="lname" name="last_name" required></td>
+            </tr>
+            <tr>
+                <td><label for="dob">Date of Birth:</label></td>
+                <td><input type="date" id="dob" name="dob" required></td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="Male" required> <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female"> <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="Other"> <label for="other">Other</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" id="email" name="email" required></td>
+            </tr>
+            <tr>
+                <td><label for="phone">Phone Number:</label></td>
+                <td><input type="tel" id="phone" name="phone" required></td>
+            </tr>
+            <tr>
+                <td><label for="address">Address:</label></td>
+                <td><textarea id="address" name="address" rows="3" required></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="course">Course:</label></td>
+                <td>
+                    <select id="course" name="course" required>
+                        <option value="">-- Select Course --</option>
+                        <option value="BSc">B.Sc</option>
+                        <option value="BCom">B.Com</option>
+                        <option value="BA">B.A</option>
+                        <option value="BTech">B.Tech</option>
+                        <option value="MSc">M.Sc</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="photo">Upload Photo:</label></td>
+                <td><input type="file" id="photo" name="photo" accept="image/*"></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+        </table>
+    </form>
+  </body>
+</html>

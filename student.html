@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body bgcolor="MistyRose">
+    <form action="">
+      <table align="center" width="700" cellpadding="10">
+        <tr>
+          <td colspan="2" align="center">
+            <h1>STUDENT REGISTRATION FORM</h1>
+          </td>
+        </tr>
+        <!-- First Name -->
+        <tr>
+          <td><label for="">Student name:</label></td>
+          <td>
+            <input type="text" size="21" placeholder="First" />
+            <input type="text" size="21" placeholder="Last" />
+          </td>
+        </tr>
+        <!-- Father Name -->
+        <tr>
+          <td><label for="">Father name:</label></td>
+          <td>
+            <input type="text" size="48" />
+          </td>
+        </tr>
+        <!-- Date of Birth -->
+        <tr>
+          <td><label for="">Date of Birth:</label></td>
+          <td>
+            <input type="text" size="3" placeholder="Day" />
+            <input type="text" size="5" placeholder="Month" />
+            <input type="text" size="8" placeholder="Year" />
+            <i>(DD:MM:YYYY)</i>
+          </td>
+          <!-- Mobile No -->
+           <tr>
+            <td><label for="">Mobile No:</label></td>
+            <td>
+                <input type="text" size="1" value="+92"> -
+                <input type="text" size="40" placeholder="3449676335">
+            </td>
+           </tr>
+        </tr>
+        <!-- Email ID -->
+        <tr>
+            <td><label for="">Email ID:</label></td>
+            <td>
+                <input type="email" size="49">
+            </td>
+        </tr>
+        <!-- Pasword -->
+         <tr>
+            <td><label for="">Password:</label></td>
+            <td>
+                <input type="password" size="49">
+            </td>
+        </tr>
+
+        <!-- Radio buttons -->
+         <tr>
+            <td>Gender:</td>
+            <td>
+                <input type="radio" id="m"  name="male">Male
+                <input type="radio" id="f"  name="male">Female
+            </td>
+         </tr>
+
+         <!-- Department -->
+          <tr>
+            <td><label for="">Department:</label>
+            </td>
+            <td>
+                <input type="checkbox"> CSE
+                <input type="checkbox"> IT
+                <input type="checkbox"> CIVIL 
+                <input type="checkbox"> IR
+                <input type="checkbox"> PHYSICS
+            </td>
+          </tr>
+          <!-- Course Selection -->
+           <tr>
+            <td><label for="">Course</label></td>
+            <td>
+                <select>
+                    <option>------------------------Select current courses------------------------</option>
+                    <option>Python</option>
+                    <option>Java</option>
+                    <option>Javascript</option>
+                    <option>C++</option>
+                    <option>Go</option>
+                    <option>HTML & CSS</option>
+                </select>
+            </td>
+           </tr>
+           <!-- Student photo -->
+            <tr>
+                <td>Student photo:</td>
+                <td>
+                    <input type="file">
+                </td>
+            </tr>
+            <!-- City -->
+             <tr>
+                <td>City:</td>
+                <td><input type="text" size="50"></td>
+             </tr>
+             <!-- Text area -->
+              <tr>
+                <td>Address:</td>
+                <td><textarea cols="48" rows="5"></textarea></td>
+              </tr>
+              <!-- Register -->
+               <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Register">
+                </td>
+                
+               </tr>
+      </table>
+    </form>
+  </body>
+</html>
